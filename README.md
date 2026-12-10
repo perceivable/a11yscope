@@ -1,5 +1,7 @@
 # A11yScope
 
+[![perceivable/a11yscope MCP server](https://glama.ai/mcp/servers/perceivable/a11yscope/badges/score.svg)](https://glama.ai/mcp/servers/perceivable/a11yscope)
+
 A Chrome extension that checks the current page against the automatable subset
 of WCAG 2.2 Level AA, and explains each finding in terms a developer can act on.
 
